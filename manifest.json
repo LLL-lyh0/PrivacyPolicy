@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-21",
+  "updated": "2026-12-06",
   "hub": {
     "title": "法律文档",
     "note": "总索引。对外的正式链接请使用带 ?id= 的地址，指定游戏后页面只显示该游戏的文档。"
@@ -52,8 +52,25 @@
       "id": "wordworld",
       "name": "WordWorld",
       "name_zh": "字世界",
-      "latest": "2026-11-21",
+      "latest": "2026-12-06",
       "versions": [
+        {
+          "v": "2026-12-06",
+          "effective": "2026-12-06",
+          "note": "统一运营主体为 lll工作室（个人开发者：罗远航），补充纯净包/TapTap 渠道包权限与 TapSDK 说明",
+          "docs": [
+            {
+              "id": "privacy",
+              "title": "隐私政策",
+              "file": "docs/wordworld/2026-12-06/privacy.md"
+            },
+            {
+              "id": "terms",
+              "title": "用户服务协议",
+              "file": "docs/wordworld/2026-12-06/terms.md"
+            }
+          ]
+        },
         {
           "v": "2026-11-21",
           "effective": "2026-11-21",
