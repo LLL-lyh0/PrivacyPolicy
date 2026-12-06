@@ -70,23 +70,6 @@
               "file": "docs/wordworld/2026-12-06/terms.md"
             }
           ]
-        },
-        {
-          "v": "2026-11-21",
-          "effective": "2026-11-21",
-          "note": "修正与游戏实际不符的表述（词库、文本输入、自定义内容）",
-          "docs": [
-            {
-              "id": "privacy",
-              "title": "隐私政策",
-              "file": "docs/wordworld/2026-11-21/privacy.md"
-            },
-            {
-              "id": "terms",
-              "title": "用户服务协议",
-              "file": "docs/wordworld/2026-11-21/terms.md"
-            }
-          ]
         }
       ]
     }
